@@ -1,0 +1,41 @@
+## OS files
+.DS_Store
+Thumbs.db
+
+## IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Logs
+*.log
+logs/
+
+## Environment files
+.env
+.env.*
+.env.example
+node_modules
+## Dependencies
+node_modules/
+
+## Build/output
+dist/
+build/
+coverage/
+out/
+
+## Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+## Misc
+*.tmp
+*.swp
